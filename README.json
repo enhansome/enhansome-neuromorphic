@@ -44,7 +44,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T09:38:42Z",
-            "open_issues": 128,
+            "open_issues": 131,
             "owner": "fangwei123456",
             "repo": "spikingjelly",
             "stars": 2189,
@@ -296,11 +296,11 @@
             "id": 883826631,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T11:23:02Z",
-            "open_issues": 42,
+            "last_commit": "2026-11-28T13:19:49Z",
+            "open_issues": 40,
             "owner": "KasperskyLab",
             "repo": "knp",
-            "stars": 56,
+            "stars": 57,
             "topics": [
               "cpp",
               "machine-learning",
@@ -457,7 +457,7 @@
             "open_issues": 56,
             "owner": "Unity-Technologies",
             "repo": "Unity-Robotics-Hub",
-            "stars": 2618,
+            "stars": 2619,
             "topics": [
               "autonomous-robots",
               "autonomy",
@@ -763,7 +763,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:45:23.598Z",
+    "last_updated": "2026-11-28T18:37:17.037Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome neuromorphic frameworks, libraries, resources, and other things",
