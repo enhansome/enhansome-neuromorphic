@@ -296,8 +296,8 @@
             "id": 883826631,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T13:19:49Z",
-            "open_issues": 40,
+            "last_commit": "2026-11-28T19:33:55Z",
+            "open_issues": 39,
             "owner": "KasperskyLab",
             "repo": "knp",
             "stars": 57,
@@ -713,8 +713,8 @@
             "id": 95533189,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-26T12:54:59Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T21:24:51Z",
+            "open_issues": 1,
             "owner": "uzh-rpg",
             "repo": "event-based_vision_resources",
             "stars": 3682,
@@ -763,7 +763,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:37:17.037Z",
+    "last_updated": "2026-11-29T18:57:41.373Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome neuromorphic frameworks, libraries, resources, and other things",
